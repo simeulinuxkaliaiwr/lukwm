@@ -3,7 +3,7 @@
 #define MOD Mod4Mask
 #define ALTMOD Mod1Mask
 #define NUM_WS 9
-#define WIN_CAPACITY 10000
+static int WIN_CAPACITY = 32;
 #define BORDER_FOCUS "#88c0d0"
 #define BORDER_UNFOCUS "#444444"
 #define BORDER_WIDTH 	3
@@ -22,6 +22,7 @@ static const char *vol_mute[] = {"wpctl","set-mute","@DEFAULT_AUDIO_SINK@","togg
 static const char *bright_up[] = {"brightnessctl","set","+10%",NULL};
 static const char *bright_down[] = {"brightnessctl","set","-10%",NULL};
 
+// Browser & Laucher commands
 static const char *menu_launcher[] = {"rofi","-show","drun",NULL};
 static const char *browser[] = {"firefox",NULL};
 
